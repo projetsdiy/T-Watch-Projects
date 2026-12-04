@@ -31,6 +31,7 @@ The T-Watch 2020 is a real connected watch with a design reminiscent of the Appl
 
 ## T-Watch projets and games
 * [Draw Mandelbrot or Julia fractals (LVGL + TFT_eSPI)](https://diyprojects.io/ttgo-t-watch-draw-mandelbrot-julia-fractals-esp32-lvgl-tft_espi/)
+* [Watch faces for My-TTGO-Watch](https://sharandac.github.io/My-TTGO-Watchfaces/). On a T-Watch 2020 V1, V2 or V3 running this firmware, try the [Crique Azur example](https://github.com/Norulab/My-TTGO-Watchfaces/releases/tag/rivage-v1.0.0). Copy the theme archive to the watch and open it in the [watch face app](https://github.com/sharandac/My-TTGO-Watch/blob/953243e4c892e4fd4e82fd67150ab26a5aed6fb1/USAGE.md#watchfaces).
 
 ## Usefull links
 * [LilyGo official website](http://www.lilygo.cn/)
@@ -89,6 +90,7 @@ La T-Watch 2020 est une véritable montre connectée au design rappelant l'Apple
 
 ## Projets et jeux pour T-Watch
 * [Dessiner des fractales de Mandelbrot ou Julia](https://projetsdiy.fr/ttgo-t-watch-projet-fractales-mandelbrot-julia-esp32/)
+* [Cadrans pour My-TTGO-Watch](https://sharandac.github.io/My-TTGO-Watchfaces/). Sur une T-Watch 2020 V1, V2 ou V3 équipée de ce micrologiciel, essayer le [cadran Crique Azur](https://github.com/Norulab/My-TTGO-Watchfaces/releases/tag/rivage-v1.0.0). Copier son archive sur la montre et l’ouvrir dans l’[application de cadrans](https://github.com/sharandac/My-TTGO-Watch/blob/953243e4c892e4fd4e82fd67150ab26a5aed6fb1/USAGE.md#watchfaces).
 
 ## Liens utiles
 * [Site officiel de LilyGo](http://www.lilygo.cn/)
